@@ -158,3 +158,14 @@ public class Main {
         System.out.println("Počet volných míst: " + parkoviste.getPocetMist());
     }
 }
+
+/*
+dolu a do zavorky vzdy ruzne
+private static Thread vytvorVlakno(Auto auto) {
+        return new Thread(() -> {
+            for (int i = 1; i <= auto.getX(); i++) {
+                auto.x();
+                System.out.println(x);
+            }
+        });
+    }*/
